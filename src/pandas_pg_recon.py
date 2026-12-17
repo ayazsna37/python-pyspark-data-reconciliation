@@ -12,7 +12,7 @@ if not pg_password:
 conn = psycopg2.connect(
     host="localhost",
     port="5432",
-    database="etl_qa_database",
+    database="etl_qa_bootcamp",
     user="postgres",
     password=pg_password
 )
