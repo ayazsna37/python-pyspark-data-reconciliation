@@ -1,0 +1,6 @@
+order_id,discrepancy_type,mismatched_columns,source_values,target_values
+ORD-1011,DUPLICATE_KEY,order_id,row_count=1,row_count=2
+ORD-1013,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,quantity=1 | net_amount=80.0
+ORD-1012,MISSING_IN_TARGET,ALL_COLUMNS,quantity=2 | net_amount=80.0,MISSING
+ORD-1010,VALUE_MISMATCH,net_amount,net_amount=90.0,net_amount=100.0
+ORD-1011,VALUE_MISMATCH,net_amount,net_amount=427.5,net_amount=450.0

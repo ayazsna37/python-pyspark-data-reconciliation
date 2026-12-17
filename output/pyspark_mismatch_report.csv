@@ -1,0 +1,41 @@
+order_id,discrepancy_type,mismatched_columns,source_values,target_values
+ORD-050001,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9001 | city=Surat | status=Completed | amount=130.0
+ORD-050002,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9002 | city=Surat | status=Completed | amount=140.0
+ORD-050003,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9003 | city=Surat | status=Completed | amount=150.0
+ORD-050004,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9004 | city=Surat | status=Completed | amount=160.0
+ORD-050005,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9005 | city=Surat | status=Completed | amount=170.0
+ORD-050006,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9006 | city=Surat | status=Completed | amount=180.0
+ORD-050007,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9007 | city=Surat | status=Completed | amount=190.0
+ORD-050008,EXTRA_IN_TARGET,ALL_COLUMNS,MISSING,customer_id=CUST-9008 | city=Surat | status=Completed | amount=200.0
+ORD-000041,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0042 | city=Delhi | status=Processing | amount=101.25,MISSING
+ORD-000042,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0043 | city=Mumbai | status=Completed | amount=102.5,MISSING
+ORD-000043,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0044 | city=Bengaluru | status=Shipped | amount=103.75,MISSING
+ORD-000044,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0045 | city=Pune | status=Processing | amount=105.0,MISSING
+ORD-000045,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0046 | city=Jaipur | status=Completed | amount=106.25,MISSING
+ORD-000046,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0047 | city=Delhi | status=Shipped | amount=107.5,MISSING
+ORD-000047,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0048 | city=Mumbai | status=Processing | amount=108.75,MISSING
+ORD-000048,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0049 | city=Bengaluru | status=Completed | amount=110.0,MISSING
+ORD-000049,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0050 | city=Pune | status=Shipped | amount=111.25,MISSING
+ORD-000050,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0051 | city=Jaipur | status=Processing | amount=112.5,MISSING
+ORD-000051,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0052 | city=Delhi | status=Completed | amount=113.75,MISSING
+ORD-000052,MISSING_IN_TARGET,ALL_COLUMNS,customer_id=CUST-0053 | city=Mumbai | status=Shipped | amount=115.0,MISSING
+ORD-000011,VALUE_MISMATCH,amount,amount=63.75,amount=79.25
+ORD-000012,VALUE_MISMATCH,amount,amount=65.0,amount=80.5
+ORD-000013,VALUE_MISMATCH,amount,amount=66.25,amount=81.75
+ORD-000014,VALUE_MISMATCH,amount,amount=67.5,amount=83.0
+ORD-000015,VALUE_MISMATCH,amount,amount=68.75,amount=84.25
+ORD-000016,VALUE_MISMATCH,amount,amount=70.0,amount=85.5
+ORD-000017,VALUE_MISMATCH,amount,amount=71.25,amount=86.75
+ORD-000018,VALUE_MISMATCH,amount,amount=72.5,amount=88.0
+ORD-000019,VALUE_MISMATCH,amount,amount=73.75,amount=89.25
+ORD-000020,VALUE_MISMATCH,amount,amount=75.0,amount=90.5
+ORD-000021,VALUE_MISMATCH,status,status=Completed,status=Cancelled
+ORD-000022,VALUE_MISMATCH,status,status=Shipped,status=Cancelled
+ORD-000023,VALUE_MISMATCH,status,status=Processing,status=Cancelled
+ORD-000024,VALUE_MISMATCH,status,status=Completed,status=Cancelled
+ORD-000025,VALUE_MISMATCH,status,status=Shipped,status=Cancelled
+ORD-000026,VALUE_MISMATCH,city,city=Delhi,city=Hyderabad
+ORD-000027,VALUE_MISMATCH,city,city=Mumbai,city=Hyderabad
+ORD-000028,VALUE_MISMATCH,city,city=Bengaluru,city=Hyderabad
+ORD-000029,VALUE_MISMATCH,city,city=Pune,city=NULL
+ORD-000030,VALUE_MISMATCH,city,city=Jaipur,city=NULL

@@ -1,0 +1,17 @@
+# Generated large datasets (reproducible via src/generate_datasets.py)
+data/*.csv
+
+# Python artifacts & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+etl_env/
+
+# Environment variables & secrets
+.env
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
